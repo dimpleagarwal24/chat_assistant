@@ -1,0 +1,3 @@
+from .products import PRODUCTS, PRODUCT_INDEX, PRODUCT_NAMES
+
+__all__ = ["PRODUCTS", "PRODUCT_INDEX", "PRODUCT_NAMES"]
